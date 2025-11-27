@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="script.js"></script>
+    <title>Student Marks Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        input {
+            width: 120px;
+            margin: 5px;
+        }
+        .result {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <center><h2>Student Marks Calculator</h2></center>
+    <p>Enter Student Name and 5 Subject Marks:</p>
+    
+    <input type="text" id="studentName" placeholder="Student Name"><br><br>
+    
+    <input type="number" id="mark1" placeholder="Mark 1">
+    <input type="number" id="mark2" placeholder="Mark 2">
+    <input type="number" id="mark3" placeholder="Mark 3">
+    <input type="number" id="mark4" placeholder="Mark 4">
+    <input type="number" id="mark5" placeholder="Mark 5">
+    <br><br>
+    
+    <button onclick="calculate()">Calculate</button>
+
+    <div class="result" id="output"></div>
+</body>
+</html>
